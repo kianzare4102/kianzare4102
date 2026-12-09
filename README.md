@@ -1,32 +1,20 @@
  <div align="center">
 
-<!-- ANIMATED HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0A192F,100:00B4D8&height=250&section=header&text=KIAN%20ZARE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descAlignY=58&descSize=22"/>
-
-<!-- TYPING ANIMATION -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0A192F,70:164E63,100:06B6D4&height=260&section=header&text=KIAN%20ZARE&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20CREATIVE%20PROBLEM%20SOLVER&descAlignY=58&descSize=17"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=00B4D8&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Kian+Zare+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Building+Modern+Web+Applications;Frontend+%7C+Backend+Development;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<!-- SOCIAL LINKS -->
-
-<a href="mailto:zkian515@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/kianzare4102">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://t.me/kianZarei3">
-<img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=06B6D4&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Building+Modern+Digital+Experiences;Frontend+%2B+Backend+Development;Code.+Create.+Innovate.+Repeat.+%F0%9F%9A%80" alt="Typing Animation"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=kianzare4102&label=PROFILE+VIEWS&color=00B4D8&style=for-the-badge"/>
+<a href="mailto:zkian515@gmail.com"><img src="https://img.shields.io/badge/EMAIL-06B6D4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/kianzare4102"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://t.me/kianZarei3"><img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=kianzare4102&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -34,68 +22,129 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-const kian = {
-    name: "Kian Zare",
-    role: "Full-Stack Developer",
-    location: "Earth 🌍",
-    email: "zkian515@gmail.com",
+Hi there! I'm **Kian Zare**, a passionate **Full-Stack Developer** who enjoys transforming ideas into modern, functional, and visually appealing digital experiences.
 
-    languages: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Python"
-    ],
+I believe great software is built through a combination of creativity, problem-solving, continuous learning, and attention to detail.
 
-    frontend: [
-        "React",
-        "Next.js",
-        "Tailwind CSS"
-    ],
+My main focus is developing responsive and user-friendly web applications while exploring both frontend and backend technologies. I enjoy experimenting with new tools, improving my coding practices, and challenging myself with real-world projects.
 
-    backend: [
-        "Python",
-        "REST APIs"
-    ],
+### ✨ What I Do
 
-    interests: [
-        "Web Development",
-        "UI/UX Design",
-        "Software Engineering"
-    ],
+- 💻 Develop modern and responsive web interfaces.
+- ⚛️ Build interactive applications using React.
+- 🌐 Work with JavaScript and modern web technologies.
+- 🐍 Explore backend development using Python.
+- 🎨 Focus on clean UI, usability, and user experience.
+- 🔍 Solve problems and continuously improve code quality.
+- 🚀 Turn creative ideas into practical digital products.
 
-    currentlyLearning: [
-        "Advanced JavaScript",
-        "Next.js",
-        "Backend Development"
-    ],
+### 🎯 My Vision
 
-    motto: "Think. Code. Build. Innovate."
-};
-```
+My goal is to become a highly skilled Full-Stack Developer, create meaningful software products, and continuously grow through learning and building real-world applications.
 
-I'm a passionate **Full-Stack Developer** who loves turning creative ideas into powerful digital experiences.
-
-I enjoy building modern, scalable, and user-friendly applications while continuously exploring new technologies and improving my development skills.
-
-- 🚀 Building modern web applications.
-- 💻 Passionate about frontend and backend development.
-- ⚛️ Working with React and JavaScript.
-- 🐍 Exploring Python and backend technologies.
-- 🎨 Interested in UI/UX and modern design.
-- 🌱 Always learning something new.
+**I don't just write code — I build experiences.**
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🧠 Technical Skills
 
 <div align="center">
 
-### 🌐 Frontend Development
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs"/>
 
-### 🎨 Styling & UI/UX
+### Backend Development
 
-<img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap
+<img src="https://skillicons.dev/icons?i=python,nodejs,express"/>
+
+### Styling & UI/UX
+
+<img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap,figma"/>
+
+### Database & Development Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,npm"/>
+
+</div>
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kianzare4102&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0A192F&title_color=06B6D4&icon_color=06B6D4&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kianzare4102&layout=donut-vertical&hide_border=true&bg_color=0A192F&title_color=06B6D4&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=kianzare4102&theme=tokyonight&hide_border=true&background=0A192F&stroke=06B6D4&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kianzare4102&bg_color=0A192F&color=06B6D4&line=06B6D4&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=kianzare4102&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+
+</div>
+
+---
+
+## 🚀 Featured Project
+
+<div align="center">
+
+### 🛒 Online Shop
+
+</div>
+
+A modern online shopping project focused on creating a smooth, intuitive, and enjoyable shopping experience.
+
+**Project Highlights**
+
+- 🛍️ Product discovery and browsing.
+- 🔎 Easy product navigation.
+- 📱 Responsive design for different screen sizes.
+- 🎨 Clean and modern user interface.
+- ⚡ Focus on usability and performance.
+
+**Technologies:** `HTML` `CSS` `JavaScript` `React`
+
+---
+
+## 🌱 Currently Exploring
+
+<div align="center">
+
+| Technology | Focus |
+|:---:|:---|
+| JavaScript | Advanced concepts |
+| React | Modern application development |
+| Next.js | Full-stack web development |
+| Python | Backend programming |
+| REST APIs | Backend integration |
+| Database | Data management |
+
+</div>
+
+---
+
+## 🎯 My Development Roadmap
+
+- [x] HTML & CSS Fundamentals
