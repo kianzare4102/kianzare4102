@@ -46,6 +46,45 @@ My goal is to become a highly skilled Full-Stack Developer, create meaningful so
 
 ---
 
+## 🖥️ Developer Terminal
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/USER-KIAN%40DEVELOPER-06B6D4?style=flat-square&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF99?style=flat-square"/>
+<img src="https://img.shields.io/badge/MODE-CREATIVE-8B5CF6?style=flat-square"/>
+
+</div>
+
+```bash
+┌──(kian㉿developer)-[~/portfolio]
+└─$ whoami
+
+Kian Zare
+Full-Stack Developer | Creative Problem Solver
+
+┌──(kian㉿developer)-[~/portfolio]
+└─$ cat interests.txt
+
+> Web Development
+> Frontend Engineering
+> React Applications
+> Python Programming
+> UI/UX & Digital Experiences
+
+┌──(kian㉿developer)-[~/portfolio]
+└─$ ./mission.sh
+
+[✓] Learn something new
+[✓] Write clean code
+[✓] Build creative projects
+[✓] Improve every day
+
+STATUS: BUILDING THE FUTURE...
+```
+
+---
+
 ## 🧠 Technical Skills
 
 <div align="center">
@@ -65,6 +104,24 @@ My goal is to become a highly skilled Full-Stack Developer, create meaningful so
 ### Database & Development Tools
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,npm"/>
+
+</div>
+
+---
+
+## ⚡ Developer Quick Facts
+
+<div align="center">
+
+| Category | Details |
+|:---|:---|
+| 👨‍💻 Role | Full-Stack Developer |
+| 🌐 Main Focus | Web Development |
+| ⚛️ Favorite Library | React |
+| 💻 Languages | HTML, CSS, JavaScript, Python |
+| 🛠️ Current Project | Online Shop |
+| 🎯 Goal | Build meaningful digital products |
+| 📚 Mindset | Continuous Learning |
 
 </div>
 
@@ -91,6 +148,16 @@ My goal is to become a highly skilled Full-Stack Developer, create meaningful so
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kianzare4102&bg_color=0A192F&color=06B6D4&line=06B6D4&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20ACTIVITY"/>
+
+</div>
+
+---
+
+## 📅 Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/06B6D4/kianzare4102" alt="Kian's GitHub Contribution Calendar" width="100%"/>
 
 </div>
 
@@ -128,12 +195,30 @@ A modern online shopping project focused on creating a smooth, intuitive, and en
 
 ---
 
+## 📌 Explore My GitHub Projects
+
+<div align="center">
+
+<a href="https://github.com/kianzare4102?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-06B6D4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/kianzare4102?tab=repositories">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=kianzare4102&repo=YOUR_REPOSITORY_NAME&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+---
+
 ## 🌱 Currently Exploring
 
 <div align="center">
 
 | Technology | Focus |
-|:---:|:---|
+|:---|:---|
 | JavaScript | Advanced concepts |
 | React | Modern application development |
 | Next.js | Full-stack web development |
@@ -181,7 +266,7 @@ A modern online shopping project focused on creating a smooth, intuitive, and en
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kianzare4102/kianzare4102/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/kianzare4102/kianzare4102/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 
 </div>
 
@@ -200,6 +285,20 @@ I'm always interested in learning, collaborating, and connecting with other deve
 <a href="https://t.me/kianZarei3"><img src="https://img.shields.io/badge/TELEGRAM-LET'S%20TALK-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 
 <a href="https://github.com/kianzare4102"><img src="https://img.shields.io/badge/GITHUB-FOLLOW%20ME-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</div>
+
+---
+
+## 🌌 A Developer's Mindset
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=06B6D4&center=true&vCenter=true&width=650&lines=Think+Different.;Build+With+Passion.;Debug+With+Patience.;Learn+Without+Limits.;Create+Something+Amazing."/>
+
+<br/>
+
+**Turning ideas into code. Turning code into experiences.**
 
 </div>
 
